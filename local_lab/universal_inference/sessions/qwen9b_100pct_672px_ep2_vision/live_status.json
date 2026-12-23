@@ -1,0 +1,12 @@
+{
+  "session": "qwen9b_100pct_672px_ep2_vision",
+  "stage": "test_pass2_ev",
+  "shift": 4,
+  "done": 2071,
+  "total": 2071,
+  "pct": 100.0,
+  "samp_per_sec": 1.22,
+  "eta_min": 0.0,
+  "vram_gb": 4.2,
+  "updated_at": "2026-12-12T13:56:15"
+}

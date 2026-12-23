@@ -1,0 +1,41 @@
+{
+  "session": "qwen9b_100pct_672px_ep2_paddleocr_surgicalrag",
+  "n_val": 596,
+  "cache": "OCR=ocr_v3_val596.json | RAG=rag_v3_val596.json",
+  "pass1": {
+    "acc": 76.01,
+    "nll": 0.7058,
+    "cats": {
+      "ocr": 80.58,
+      "spatial_lr": 89.77,
+      "flora_fauna": 72.44,
+      "geo_culture": 63.38,
+      "people": 63.16,
+      "general": 74.34
+    }
+  },
+  "pass2_ev_tta": {
+    "acc": 78.86,
+    "nll": 0.6635,
+    "cats": {
+      "ocr": 84.17,
+      "spatial_lr": 89.77,
+      "flora_fauna": 75.59,
+      "geo_culture": 67.61,
+      "people": 52.63,
+      "general": 78.95
+    }
+  },
+  "final_blended": {
+    "acc": 78.86,
+    "nll": 0.6671,
+    "cats": {
+      "ocr": 84.89,
+      "spatial_lr": 89.77,
+      "flora_fauna": 74.02,
+      "geo_culture": 67.61,
+      "people": 57.89,
+      "general": 78.95
+    }
+  }
+}

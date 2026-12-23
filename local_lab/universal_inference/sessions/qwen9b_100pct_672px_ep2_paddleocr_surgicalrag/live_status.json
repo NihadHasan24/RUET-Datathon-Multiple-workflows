@@ -1,0 +1,12 @@
+{
+  "session": "qwen9b_100pct_672px_ep2_paddleocr_surgicalrag",
+  "stage": "test_pass2_ev",
+  "shift": 4,
+  "done": 1825,
+  "total": 1825,
+  "pct": 100.0,
+  "samp_per_sec": 1.28,
+  "eta_min": 0.0,
+  "vram_gb": 4.2,
+  "updated_at": "2026-12-12T16:17:43"
+}

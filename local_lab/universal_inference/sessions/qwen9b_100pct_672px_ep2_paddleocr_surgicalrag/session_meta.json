@@ -1,0 +1,12 @@
+{
+  "name": "qwen9b_100pct_672px_ep2_paddleocr_surgicalrag",
+  "adapter_dir": "D:\\Ruet\\local_lab\\runs\\qwen9b_100pct_672px_ep2_paddleocr_surgicalrag\\best_adapter",
+  "base_model": "D:\\Ruet\\local_lab\\models\\Qwen3.5-9B",
+  "family": "qwen3_5",
+  "prompt_style": "qwen35_evidence",
+  "primary_side": 672,
+  "expert_side": 896,
+  "is_evidence_trained": true,
+  "lora_r": 32,
+  "size_mb": 323.2
+}

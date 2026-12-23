@@ -1,0 +1,351 @@
+{
+  "model": "CulturalPangea-7B",
+  "split": "50% (1,190 train / 298 val)",
+  "standalone_cp7b": {
+    "primary": {
+      "acc": 57.05,
+      "nll": 1.2169,
+      "cats": {
+        "ocr": 37.14,
+        "spatial_lr": 65.91,
+        "flora_fauna": 53.97,
+        "geo_culture": 74.29,
+        "people": 50.0,
+        "general": 65.79
+      }
+    },
+    "highres_tta": {
+      "acc": 59.4,
+      "nll": 1.0372,
+      "cats": {
+        "ocr": 40.0,
+        "spatial_lr": 70.45,
+        "flora_fauna": 60.32,
+        "geo_culture": 65.71,
+        "people": 50.0,
+        "general": 68.42
+      }
+    },
+    "evidence_tta": {
+      "acc": 63.76,
+      "nll": 0.9747,
+      "cats": {
+        "ocr": 64.29,
+        "spatial_lr": 63.64,
+        "flora_fauna": 61.9,
+        "geo_culture": 65.71,
+        "people": 50.0,
+        "general": 65.79
+      }
+    }
+  },
+  "results_cp7b_global": [
+    {
+      "name": "Conservative (~35% routed)",
+      "routed_pct": 47.32,
+      "oof_acc": 63.42,
+      "oof_nll": 1.0104,
+      "direct_acc": 77.71,
+      "routed_before_acc": 34.04,
+      "routed_after_acc": 47.52,
+      "cats": {
+        "ocr": 61.43,
+        "spatial_lr": 65.91,
+        "flora_fauna": 58.73,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 65.79
+      }
+    },
+    {
+      "name": "Balanced (~50% routed)",
+      "routed_pct": 61.41,
+      "oof_acc": 64.77,
+      "oof_nll": 0.9861,
+      "direct_acc": 81.74,
+      "routed_before_acc": 41.53,
+      "routed_after_acc": 54.1,
+      "cats": {
+        "ocr": 60.0,
+        "spatial_lr": 68.18,
+        "flora_fauna": 61.9,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 68.42
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 66.11,
+      "oof_nll": 0.9249,
+      "direct_acc": 0.0,
+      "routed_before_acc": 57.05,
+      "routed_after_acc": 66.11,
+      "cats": {
+        "ocr": 62.86,
+        "spatial_lr": 70.45,
+        "flora_fauna": 61.9,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 69.74
+      }
+    }
+  ],
+  "results_cp7b_rag_aware": [
+    {
+      "name": "Conservative (~35% routed)",
+      "routed_pct": 47.32,
+      "oof_acc": 63.42,
+      "oof_nll": 1.0092,
+      "direct_acc": 77.71,
+      "routed_before_acc": 34.04,
+      "routed_after_acc": 47.52,
+      "cats": {
+        "ocr": 61.43,
+        "spatial_lr": 65.91,
+        "flora_fauna": 58.73,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 65.79
+      }
+    },
+    {
+      "name": "Balanced (~50% routed)",
+      "routed_pct": 61.41,
+      "oof_acc": 64.77,
+      "oof_nll": 0.9862,
+      "direct_acc": 81.74,
+      "routed_before_acc": 41.53,
+      "routed_after_acc": 54.1,
+      "cats": {
+        "ocr": 60.0,
+        "spatial_lr": 68.18,
+        "flora_fauna": 61.9,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 68.42
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 65.77,
+      "oof_nll": 0.9286,
+      "direct_acc": 0.0,
+      "routed_before_acc": 57.05,
+      "routed_after_acc": 65.77,
+      "cats": {
+        "ocr": 62.86,
+        "spatial_lr": 70.45,
+        "flora_fauna": 61.9,
+        "geo_culture": 65.71,
+        "people": 60.0,
+        "general": 69.74
+      }
+    }
+  ],
+  "results_cp7b_cat_aware": [
+    {
+      "name": "Conservative (~35% routed)",
+      "routed_pct": 47.32,
+      "oof_acc": 63.42,
+      "oof_nll": 1.0094,
+      "direct_acc": 77.71,
+      "routed_before_acc": 34.04,
+      "routed_after_acc": 47.52,
+      "cats": {
+        "ocr": 61.43,
+        "spatial_lr": 65.91,
+        "flora_fauna": 58.73,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 65.79
+      }
+    },
+    {
+      "name": "Balanced (~50% routed)",
+      "routed_pct": 61.41,
+      "oof_acc": 64.43,
+      "oof_nll": 0.9921,
+      "direct_acc": 81.74,
+      "routed_before_acc": 41.53,
+      "routed_after_acc": 53.55,
+      "cats": {
+        "ocr": 60.0,
+        "spatial_lr": 68.18,
+        "flora_fauna": 60.32,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 68.42
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 65.77,
+      "oof_nll": 0.9323,
+      "direct_acc": 0.0,
+      "routed_before_acc": 57.05,
+      "routed_after_acc": 65.77,
+      "cats": {
+        "ocr": 62.86,
+        "spatial_lr": 70.45,
+        "flora_fauna": 60.32,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 69.74
+      }
+    }
+  ],
+  "full_fusion_weights_cp7b": {
+    "primary": 0.0,
+    "highres_tta": 0.3874,
+    "evidence_tta": 0.6126
+  },
+  "full_fusion_temps_cp7b": [
+    1.55,
+    1.025,
+    0.975
+  ],
+  "peak_vram_gb": 4.88,
+  "elapsed_min": 42.0,
+  "cross_family_9b_cp7b": {
+    "global": [
+      {
+        "name": "Conservative (~35% routed)",
+        "routed_pct": 26.85,
+        "oof_acc": 77.52,
+        "oof_nll": 0.7078,
+        "direct_acc": 85.32,
+        "routed_before_acc": 47.5,
+        "routed_after_acc": 56.25,
+        "cats": {
+          "ocr": 81.43,
+          "spatial_lr": 88.64,
+          "flora_fauna": 74.6,
+          "geo_culture": 65.71,
+          "people": 50.0,
+          "general": 78.95
+        }
+      },
+      {
+        "name": "Balanced (~50% routed)",
+        "routed_pct": 41.61,
+        "oof_acc": 80.87,
+        "oof_nll": 0.6685,
+        "direct_acc": 90.8,
+        "routed_before_acc": 53.23,
+        "routed_after_acc": 66.94,
+        "cats": {
+          "ocr": 85.71,
+          "spatial_lr": 86.36,
+          "flora_fauna": 79.37,
+          "geo_culture": 68.57,
+          "people": 70.0,
+          "general": 81.58
+        }
+      },
+      {
+        "name": "Full Multi-Expert Fusion",
+        "routed_pct": 100.0,
+        "oof_acc": 79.87,
+        "oof_nll": 0.6319,
+        "direct_acc": 0.0,
+        "routed_before_acc": 75.17,
+        "routed_after_acc": 79.87,
+        "cats": {
+          "ocr": 85.71,
+          "spatial_lr": 84.09,
+          "flora_fauna": 77.78,
+          "geo_culture": 68.57,
+          "people": 70.0,
+          "general": 80.26
+        }
+      }
+    ],
+    "weights": {
+      "9b_highres_tta": 0.4326,
+      "9b_evidence_tta": 0.519,
+      "cp7b_highres_tta": 0.0236,
+      "cp7b_evidence_tta": 0.0247
+    },
+    "temps": [
+      0.8,
+      0.725,
+      1.025,
+      0.975
+    ]
+  },
+  "cross_family_9b_4b_cp7b": {
+    "global": [
+      {
+        "name": "Conservative (~35% routed)",
+        "routed_pct": 26.85,
+        "oof_acc": 77.85,
+        "oof_nll": 0.7079,
+        "direct_acc": 85.32,
+        "routed_before_acc": 47.5,
+        "routed_after_acc": 57.5,
+        "cats": {
+          "ocr": 82.86,
+          "spatial_lr": 88.64,
+          "flora_fauna": 74.6,
+          "geo_culture": 65.71,
+          "people": 50.0,
+          "general": 78.95
+        }
+      },
+      {
+        "name": "Balanced (~50% routed)",
+        "routed_pct": 41.61,
+        "oof_acc": 80.54,
+        "oof_nll": 0.6692,
+        "direct_acc": 90.8,
+        "routed_before_acc": 53.23,
+        "routed_after_acc": 66.13,
+        "cats": {
+          "ocr": 85.71,
+          "spatial_lr": 86.36,
+          "flora_fauna": 79.37,
+          "geo_culture": 65.71,
+          "people": 70.0,
+          "general": 81.58
+        }
+      },
+      {
+        "name": "Full Multi-Expert Fusion",
+        "routed_pct": 100.0,
+        "oof_acc": 81.21,
+        "oof_nll": 0.6093,
+        "direct_acc": 0.0,
+        "routed_before_acc": 75.17,
+        "routed_after_acc": 81.21,
+        "cats": {
+          "ocr": 88.57,
+          "spatial_lr": 86.36,
+          "flora_fauna": 79.37,
+          "geo_culture": 65.71,
+          "people": 70.0,
+          "general": 81.58
+        }
+      }
+    ],
+    "weights": {
+      "9b_highres_tta": 0.333,
+      "9b_evidence_tta": 0.3871,
+      "4b_highres_tta": 0.0599,
+      "4b_evidence_tta": 0.2199,
+      "cp7b_highres_tta": 0.0,
+      "cp7b_evidence_tta": 0.0
+    },
+    "temps": [
+      0.8,
+      0.725,
+      0.75,
+      0.75,
+      1.025,
+      0.975
+    ]
+  }
+}

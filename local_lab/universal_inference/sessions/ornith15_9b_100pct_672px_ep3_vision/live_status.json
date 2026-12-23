@@ -1,0 +1,12 @@
+{
+  "session": "ornith15_9b_100pct_672px_ep3_vision",
+  "stage": "test_pass2_ev",
+  "shift": 4,
+  "done": 1474,
+  "total": 1474,
+  "pct": 100.0,
+  "samp_per_sec": 1.27,
+  "eta_min": 0.0,
+  "vram_gb": 4.18,
+  "updated_at": "2026-12-12T18:17:36"
+}

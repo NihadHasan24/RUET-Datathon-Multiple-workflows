@@ -1,0 +1,18 @@
+{
+  "state": "training",
+  "run_name": "banglavlm_v2_4ep_evidence_live",
+  "epoch": 1,
+  "max_epochs": 4,
+  "epoch_step": 160,
+  "steps_per_epoch": 298,
+  "global_step": 160,
+  "last_20_train_loss": 1.5415,
+  "last_20_val_loss": 1.4432,
+  "last_20_val_acc_pct": 40.83,
+  "best_val_acc_pct": 23.66,
+  "best_val_nll": 1.7793,
+  "best_epoch": 0,
+  "vram_peak_gb": 5.78,
+  "elapsed_min": 39.4,
+  "updated_at": "2026-12-11T15:40:24"
+}

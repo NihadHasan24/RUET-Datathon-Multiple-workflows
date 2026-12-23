@@ -1,0 +1,71 @@
+{
+  "schema": "ruet-q38-27b-9b-v1",
+  "mode": "train",
+  "cfg": {
+    "seed": 42,
+    "branch_a": {
+      "repo": "Qwen/Qwen3.8-27B",
+      "rank": 32,
+      "lr": 8e-05,
+      "lr_merger": 2.5e-05,
+      "epochs": 2,
+      "patience": 2,
+      "accumulation": 8,
+      "train_side": 672,
+      "inference_side": 896,
+      "eval_batch": 1,
+      "label_smoothing": 0.06
+    },
+    "branch_b": {
+      "repo": "Qwen/Qwen3.5-9B",
+      "rank": 32,
+      "lr": 0.0001,
+      "lr_merger": 3e-05,
+      "epochs": 3,
+      "patience": 2,
+      "accumulation": 8,
+      "train_side": 672,
+      "inference_side": 672,
+      "eval_batch": 2,
+      "label_smoothing": 0.08
+    },
+    "step_val_every": 20,
+    "step_val_size": 60,
+    "checkpoint_every_steps": 60,
+    "min_delta_nll": 0.002,
+    "shifts": [
+      0,
+      2,
+      4
+    ],
+    "tta_temperature": 1.35,
+    "evidence_dropout": 0.15,
+    "route_target": 0.5,
+    "default_profile": "full",
+    "rag_max_chars": 920,
+    "ocr_side": 1600,
+    "ocr_crops_text": 14,
+    "ocr_crops_other": 6,
+    "ocr_batch_size": 4,
+    "ocr_token_limit": 48,
+    "ocr_max_chars": 320
+  },
+  "train_file": "dbd08880bc27efccc14b0b82d70bc76347ac06e18be63c18936da61348d021b4",
+  "stack": {
+    "transformers": "5.27.0",
+    "peft": "0.21.2",
+    "accelerate": "1.15.0",
+    "bitsandbytes": "0.50.2",
+    "huggingface-hub": "2.7.0",
+    "safetensors": "0.8.0",
+    "easyocr": "1.7.2",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "numpy": "2.1.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "tokenizers": "0.23.3",
+    "timm": "1.0.30",
+    "sentencepiece": "0.2.2"
+  }
+}

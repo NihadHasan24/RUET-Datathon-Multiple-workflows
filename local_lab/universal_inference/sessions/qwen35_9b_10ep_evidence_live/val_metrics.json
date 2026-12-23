@@ -1,0 +1,41 @@
+{
+  "session": "qwen35_9b_10ep_evidence_live",
+  "n_val": 596,
+  "cache": "OCR=ocr_v3_val596.json | RAG=rag_v3_val596.json",
+  "pass1": {
+    "acc": 76.68,
+    "nll": 0.7283,
+    "cats": {
+      "ocr": 76.98,
+      "spatial_lr": 92.05,
+      "flora_fauna": 75.59,
+      "geo_culture": 61.97,
+      "people": 47.37,
+      "general": 78.95
+    }
+  },
+  "pass2_ev_tta": {
+    "acc": 77.01,
+    "nll": 0.6742,
+    "cats": {
+      "ocr": 79.14,
+      "spatial_lr": 82.95,
+      "flora_fauna": 74.8,
+      "geo_culture": 64.79,
+      "people": 52.63,
+      "general": 82.24
+    }
+  },
+  "final_blended": {
+    "acc": 77.18,
+    "nll": 0.675,
+    "cats": {
+      "ocr": 79.86,
+      "spatial_lr": 86.36,
+      "flora_fauna": 74.8,
+      "geo_culture": 63.38,
+      "people": 52.63,
+      "general": 80.92
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "Baseline 9B Full (HR + EV)": {
+    "acc": 79.53,
+    "nll": 0.5952,
+    "weights": [
+      0.6388,
+      0.3612
+    ],
+    "cats": {
+      "ocr": 86.33,
+      "spatial_lr": 87.5,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  },
+  "+ Visual-RAG (DINOv2+SigLIP2 FAISS)": {
+    "acc": 79.53,
+    "nll": 0.5952,
+    "weights": [
+      0.6385,
+      0.3615,
+      0.0
+    ],
+    "cats": {
+      "ocr": 86.33,
+      "spatial_lr": 87.5,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  },
+  "+ SigLIP-2 Zero-Shot I2T": {
+    "acc": 79.53,
+    "nll": 0.5952,
+    "weights": [
+      0.6385,
+      0.3615,
+      0.0
+    ],
+    "cats": {
+      "ocr": 86.33,
+      "spatial_lr": 87.5,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  },
+  "+ Visual-RAG + SigLIP-2 I2T (All 4)": {
+    "acc": 79.53,
+    "nll": 0.5952,
+    "weights": [
+      0.6385,
+      0.3615,
+      0.0,
+      0.0
+    ],
+    "cats": {
+      "ocr": 86.33,
+      "spatial_lr": 87.5,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  },
+  "Balanced Router Baseline (9B HR + EV)": {
+    "acc": 79.87,
+    "nll": 0.6197,
+    "cats": {
+      "ocr": 87.05,
+      "spatial_lr": 88.64,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  },
+  "Balanced Router + Visual-RAG + SigLIP2-I2T": {
+    "acc": 79.87,
+    "nll": 0.6197,
+    "cats": {
+      "ocr": 87.05,
+      "spatial_lr": 88.64,
+      "flora_fauna": 74.8,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 79.61
+    }
+  }
+}

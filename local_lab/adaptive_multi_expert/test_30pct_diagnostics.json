@@ -1,0 +1,32 @@
+{
+  "test_rows": 1184,
+  "direct_rows": 381,
+  "routed_rows": 803,
+  "routed_pct": 67.82,
+  "predictions_refined_by_experts": 263,
+  "refined_pct_of_routed": 32.75,
+  "pred_distribution": {
+    "A": 224,
+    "B": 279,
+    "C": 228,
+    "D": 233,
+    "E": 220
+  },
+  "pred_distribution_pct": {
+    "A": 18.92,
+    "B": 23.56,
+    "C": 19.26,
+    "D": 19.68,
+    "E": 18.58
+  },
+  "timings_min": {
+    "test_primary_672": 6.72,
+    "test_routed_paddleocr": 8.18,
+    "test_routed_highres896_tta": 18.31,
+    "test_routed_evidence_tta": 16.02,
+    "test_total_end_to_end": 49.23,
+    "script_total": 64.32
+  },
+  "peak_vram_gb": 3.63,
+  "preview_csv": "d:\\Ruet\\local_lab\\adaptive_multi_expert\\test_30pct_preview.csv"
+}

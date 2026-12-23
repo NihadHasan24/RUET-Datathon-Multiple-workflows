@@ -1,0 +1,119 @@
+{
+  "adapter": "d:\\Ruet\\local_lab\\runs\\qwen35_9b_10ep_evidence_live\\best_adapter",
+  "val_596": {
+    "primary_672": {
+      "acc": 74.16,
+      "nll": 0.7576,
+      "cats": {
+        "ocr": 73.38,
+        "spatial_lr": 87.5,
+        "flora_fauna": 68.5,
+        "geo_culture": 67.61,
+        "people": 63.16,
+        "general": 76.32
+      }
+    },
+    "highres_896_tta": {
+      "acc": 78.52,
+      "nll": 0.6716,
+      "cats": {
+        "ocr": 84.17,
+        "spatial_lr": 86.36,
+        "flora_fauna": 73.23,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    },
+    "ep3_evidence_tta": {
+      "acc": 76.34,
+      "nll": 0.7043,
+      "cats": {
+        "ocr": 77.7,
+        "spatial_lr": 89.77,
+        "flora_fauna": 74.8,
+        "geo_culture": 63.38,
+        "people": 42.11,
+        "general": 78.95
+      }
+    },
+    "oof_balanced_global": {
+      "acc": 80.54,
+      "nll": 0.6169,
+      "cats": {
+        "ocr": 85.61,
+        "spatial_lr": 88.64,
+        "flora_fauna": 77.95,
+        "geo_culture": 69.01,
+        "people": 68.42,
+        "general": 80.26
+      }
+    },
+    "oof_balanced_rag_aware": {
+      "acc": 80.37,
+      "nll": 0.6196,
+      "cats": {
+        "ocr": 85.61,
+        "spatial_lr": 88.64,
+        "flora_fauna": 77.95,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 80.26
+      }
+    },
+    "oof_full_global": {
+      "acc": 80.54,
+      "nll": 0.5917,
+      "cats": {
+        "ocr": 85.61,
+        "spatial_lr": 87.5,
+        "flora_fauna": 77.95,
+        "geo_culture": 69.01,
+        "people": 68.42,
+        "general": 80.92
+      }
+    },
+    "oof_full_rag_aware": {
+      "acc": 80.2,
+      "nll": 0.5934,
+      "cats": {
+        "ocr": 85.61,
+        "spatial_lr": 87.5,
+        "flora_fauna": 77.95,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 80.26
+      }
+    }
+  },
+  "fusion_params": {
+    "mode": "global",
+    "direct_temp": 1.125,
+    "global_temps": [
+      1.4,
+      0.825,
+      0.975
+    ],
+    "global_weights": {
+      "primary": 0.0,
+      "highres_896": 0.5979,
+      "ep3_evidence": 0.4021
+    }
+  },
+  "test_3947": {
+    "routed_count": 1977,
+    "routed_pct": 50.09,
+    "flipped_vs_primary": 604,
+    "changed_vs_old_ep2_sub": 230,
+    "class_balance": {
+      "A": "813 (20.6%)",
+      "B": "829 (21.0%)",
+      "C": "784 (19.9%)",
+      "D": "806 (20.4%)",
+      "E": "715 (18.1%)"
+    },
+    "submission_path": "d:\\Ruet\\submission_9b_ep3_adaptive_rag_ocr.csv"
+  },
+  "peak_vram_gb": 4.22,
+  "total_min": 71.17
+}

@@ -1,0 +1,36 @@
+{
+  "base_model": "unsloth/Qwen3-VL-8B-Instruct-unsloth-bnb-4bit",
+  "adapter_dir": "C:\\Users\\User\\Downloads\\final_adapter-20261210T210246Z-1-001\\final_adapter",
+  "test_rows": 3947,
+  "routed_rows": 2188,
+  "routed_pct": 55.43,
+  "routed_with_rag": 562,
+  "routed_with_ocr": 1051,
+  "flips_from_pure": 498,
+  "flips_with_rag": 157,
+  "flips_with_ocr": 263,
+  "flip_by_category": {
+    "people": 11,
+    "ocr": 173,
+    "geo_culture": 75,
+    "flora_fauna": 121,
+    "spatial_lr": 45,
+    "general": 73
+  },
+  "pure_dist": {
+    "D": 640,
+    "E": 536,
+    "A": 1202,
+    "C": 696,
+    "B": 873
+  },
+  "final_dist": {
+    "D": 674,
+    "E": 597,
+    "C": 733,
+    "B": 839,
+    "A": 1104
+  },
+  "peak_vram_gib": 5.25,
+  "submission_ready_path": "d:\\Ruet\\submission_ready.csv"
+}

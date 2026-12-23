@@ -1,0 +1,22 @@
+{
+  "state": "training",
+  "run_name": "qwen35_9b_10ep_evidence_live",
+  "epoch": 6,
+  "max_epochs": 10,
+  "epoch_step": 180,
+  "steps_per_epoch": 298,
+  "global_step": 1670,
+  "last_20_train_loss": 0.3664,
+  "last_20_val_loss": 0.987,
+  "last_20_val_acc_pct": 73.33,
+  "val_probe_n": 120,
+  "lr": 4.650836652490252e-05,
+  "best_val_acc_pct": 77.01,
+  "best_val_nll": 0.7181,
+  "best_epoch": 3,
+  "no_improve_epochs": 2,
+  "patience": 3,
+  "vram_peak_gb": 5.5,
+  "elapsed_min": 495.95,
+  "updated_at": "2026-12-11T13:09:56"
+}

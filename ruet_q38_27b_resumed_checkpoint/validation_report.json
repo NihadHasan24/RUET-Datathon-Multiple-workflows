@@ -1,0 +1,72 @@
+{
+  "mode": "standalone_27b",
+  "repo": "Qwen/Qwen3.8-27B",
+  "direct_896": {
+    "accuracy": 0.75,
+    "correct": 447,
+    "n": 596,
+    "nll": 0.6981847385002756,
+    "categories": {
+      "flora_fauna": {
+        "accuracy": 0.7761194029850746,
+        "n": 134
+      },
+      "general": {
+        "accuracy": 0.75,
+        "n": 152
+      },
+      "geo_culture": {
+        "accuracy": 0.7142857142857143,
+        "n": 63
+      },
+      "ocr": {
+        "accuracy": 0.7103448275862069,
+        "n": 145
+      },
+      "people": {
+        "accuracy": 0.5,
+        "n": 16
+      },
+      "spatial_lr": {
+        "accuracy": 0.8488372093023255,
+        "n": 86
+      }
+    }
+  },
+  "tta_896": {
+    "accuracy": 0.7718120805369127,
+    "correct": 460,
+    "n": 596,
+    "nll": 0.658998873846361,
+    "categories": {
+      "flora_fauna": {
+        "accuracy": 0.7835820895522388,
+        "n": 134
+      },
+      "general": {
+        "accuracy": 0.7631578947368421,
+        "n": 152
+      },
+      "geo_culture": {
+        "accuracy": 0.7142857142857143,
+        "n": 63
+      },
+      "ocr": {
+        "accuracy": 0.7655172413793103,
+        "n": 145
+      },
+      "people": {
+        "accuracy": 0.5625,
+        "n": 16
+      },
+      "spatial_lr": {
+        "accuracy": 0.8604651162790697,
+        "n": 86
+      }
+    }
+  },
+  "calibrated_temperatures": {
+    "direct": 1.2011,
+    "tta": 0.833
+  }
+}

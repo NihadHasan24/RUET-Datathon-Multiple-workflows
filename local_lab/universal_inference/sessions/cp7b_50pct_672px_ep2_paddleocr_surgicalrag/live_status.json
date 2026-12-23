@@ -1,0 +1,12 @@
+{
+  "session": "cp7b_50pct_672px_ep2_paddleocr_surgicalrag",
+  "stage": "test_pass2_ev",
+  "shift": 2,
+  "done": 700,
+  "total": 2445,
+  "pct": 28.6,
+  "samp_per_sec": 0.66,
+  "eta_min": 44.1,
+  "vram_gb": 5.38,
+  "updated_at": "2026-12-12T23:18:26"
+}

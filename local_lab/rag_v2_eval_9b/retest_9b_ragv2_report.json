@@ -1,0 +1,186 @@
+{
+  "changed_rows": 110,
+  "changed_acc_v1": 58.18,
+  "changed_acc_v2": 58.18,
+  "rescued": 3,
+  "regressed": 3,
+  "oof_v1": [
+    {
+      "name": "Conservative (~30% routed)",
+      "routed_pct": 30.37,
+      "oof_acc": 79.36,
+      "oof_nll": 0.647,
+      "direct_acc": 90.6,
+      "routed_before_acc": 36.46,
+      "routed_after_acc": 53.59,
+      "cats": {
+        "ocr": 86.33,
+        "spatial_lr": 89.77,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 63.16,
+        "general": 78.95
+      }
+    },
+    {
+      "name": "Balanced (~47% routed)",
+      "routed_pct": 46.81,
+      "oof_acc": 79.87,
+      "oof_nll": 0.6193,
+      "direct_acc": 93.38,
+      "routed_before_acc": 52.33,
+      "routed_after_acc": 64.52,
+      "cats": {
+        "ocr": 87.05,
+        "spatial_lr": 88.64,
+        "flora_fauna": 74.8,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 79.53,
+      "oof_nll": 0.5953,
+      "direct_acc": 0.0,
+      "routed_before_acc": 74.16,
+      "routed_after_acc": 79.53,
+      "cats": {
+        "ocr": 86.33,
+        "spatial_lr": 87.5,
+        "flora_fauna": 74.8,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    }
+  ],
+  "oof_v2": [
+    {
+      "name": "Conservative (~30% routed)",
+      "routed_pct": 30.87,
+      "oof_acc": 79.19,
+      "oof_nll": 0.6474,
+      "direct_acc": 90.78,
+      "routed_before_acc": 36.96,
+      "routed_after_acc": 53.26,
+      "cats": {
+        "ocr": 87.05,
+        "spatial_lr": 89.77,
+        "flora_fauna": 72.44,
+        "geo_culture": 67.61,
+        "people": 63.16,
+        "general": 78.95
+      }
+    },
+    {
+      "name": "Balanced (~47% routed)",
+      "routed_pct": 47.32,
+      "oof_acc": 79.7,
+      "oof_nll": 0.62,
+      "direct_acc": 93.63,
+      "routed_before_acc": 52.48,
+      "routed_after_acc": 64.18,
+      "cats": {
+        "ocr": 87.05,
+        "spatial_lr": 88.64,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 79.36,
+      "oof_nll": 0.5955,
+      "direct_acc": 0.0,
+      "routed_before_acc": 74.16,
+      "routed_after_acc": 79.36,
+      "cats": {
+        "ocr": 86.33,
+        "spatial_lr": 87.5,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    }
+  ],
+  "oof_combined_v1_v2": [
+    {
+      "name": "Conservative (~30% routed)",
+      "routed_pct": 30.87,
+      "oof_acc": 79.36,
+      "oof_nll": 0.6468,
+      "direct_acc": 90.78,
+      "routed_before_acc": 36.96,
+      "routed_after_acc": 53.8,
+      "cats": {
+        "ocr": 86.33,
+        "spatial_lr": 89.77,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 63.16,
+        "general": 78.95
+      }
+    },
+    {
+      "name": "Balanced (~47% routed)",
+      "routed_pct": 47.32,
+      "oof_acc": 79.7,
+      "oof_nll": 0.6208,
+      "direct_acc": 93.63,
+      "routed_before_acc": 52.48,
+      "routed_after_acc": 64.18,
+      "cats": {
+        "ocr": 87.05,
+        "spatial_lr": 88.64,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 79.36,
+      "oof_nll": 0.5968,
+      "direct_acc": 0.0,
+      "routed_before_acc": 74.16,
+      "routed_after_acc": 79.36,
+      "cats": {
+        "ocr": 86.33,
+        "spatial_lr": 87.5,
+        "flora_fauna": 74.02,
+        "geo_culture": 67.61,
+        "people": 68.42,
+        "general": 79.61
+      }
+    }
+  ],
+  "oof_v2_rag_aware": [
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 80.03,
+      "oof_nll": 0.5897,
+      "direct_acc": 0.0,
+      "routed_before_acc": 74.16,
+      "routed_after_acc": 80.03,
+      "cats": {
+        "ocr": 85.61,
+        "spatial_lr": 87.5,
+        "flora_fauna": 76.38,
+        "geo_culture": 70.42,
+        "people": 68.42,
+        "general": 79.61
+      }
+    }
+  ],
+  "elapsed_min": 4.91
+}

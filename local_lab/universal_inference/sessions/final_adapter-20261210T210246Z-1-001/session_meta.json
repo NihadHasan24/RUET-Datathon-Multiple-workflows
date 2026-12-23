@@ -1,0 +1,12 @@
+{
+  "name": "final_adapter-20261210T210246Z-1-001",
+  "adapter_dir": "C:\\Users\\User\\Downloads\\final_adapter-20261210T210246Z-1-001\\final_adapter",
+  "base_model": "d:\\Ruet\\local_lab\\models\\Qwen3-VL-8B-Instruct-bnb-4bit",
+  "family": "qwen3_vl",
+  "prompt_style": "qwen3vl_colab",
+  "primary_side": 448,
+  "expert_side": 560,
+  "is_evidence_trained": false,
+  "lora_r": 16,
+  "size_mb": 174.7
+}

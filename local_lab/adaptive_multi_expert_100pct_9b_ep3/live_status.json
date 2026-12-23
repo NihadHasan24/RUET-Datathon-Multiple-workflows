@@ -1,0 +1,43 @@
+{
+  "stage": "finished",
+  "submission_path": "d:\\Ruet\\submission_9b_ep3_adaptive_rag_ocr.csv",
+  "val_ep3_evidence_tta": {
+    "acc": 76.34,
+    "nll": 0.7043,
+    "cats": {
+      "ocr": 77.7,
+      "spatial_lr": 89.77,
+      "flora_fauna": 74.8,
+      "geo_culture": 63.38,
+      "people": 42.11,
+      "general": 78.95
+    }
+  },
+  "oof_balanced_global": {
+    "acc": 80.54,
+    "nll": 0.6169,
+    "cats": {
+      "ocr": 85.61,
+      "spatial_lr": 88.64,
+      "flora_fauna": 77.95,
+      "geo_culture": 69.01,
+      "people": 68.42,
+      "general": 80.26
+    }
+  },
+  "oof_balanced_rag_aware": {
+    "acc": 80.37,
+    "nll": 0.6196,
+    "cats": {
+      "ocr": 85.61,
+      "spatial_lr": 88.64,
+      "flora_fauna": 77.95,
+      "geo_culture": 67.61,
+      "people": 68.42,
+      "general": 80.26
+    }
+  },
+  "total_min": 71.17,
+  "peak_vram_gb": 4.22,
+  "updated_at": "2026-12-11T14:31:11"
+}

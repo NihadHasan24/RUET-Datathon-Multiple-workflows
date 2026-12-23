@@ -1,0 +1,74 @@
+{
+  "split": "50% (1,190 train / 298 val)",
+  "baseline_30pct": {
+    "balanced_oof_acc": 72.15,
+    "balanced_oof_nll": 0.826,
+    "full_fusion_oof_acc": 72.48,
+    "full_fusion_oof_nll": 0.7865
+  },
+  "results_50pct": [
+    {
+      "name": "Conservative (~35% routed)",
+      "routed_pct": 40.27,
+      "oof_acc": 74.16,
+      "oof_nll": 0.7387,
+      "direct_acc": 88.2,
+      "routed_before_acc": 45.0,
+      "routed_after_acc": 53.33,
+      "cats": {
+        "ocr": 80.0,
+        "spatial_lr": 86.36,
+        "flora_fauna": 63.49,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 75.0
+      }
+    },
+    {
+      "name": "Balanced (~50% routed)",
+      "routed_pct": 52.35,
+      "oof_acc": 75.17,
+      "oof_nll": 0.7053,
+      "direct_acc": 94.37,
+      "routed_before_acc": 49.36,
+      "routed_after_acc": 57.69,
+      "cats": {
+        "ocr": 81.43,
+        "spatial_lr": 86.36,
+        "flora_fauna": 65.08,
+        "geo_culture": 71.43,
+        "people": 60.0,
+        "general": 75.0
+      }
+    },
+    {
+      "name": "Full Multi-Expert Fusion",
+      "routed_pct": 100.0,
+      "oof_acc": 75.5,
+      "oof_nll": 0.6754,
+      "direct_acc": 0.0,
+      "routed_before_acc": 70.81,
+      "routed_after_acc": 75.5,
+      "cats": {
+        "ocr": 81.43,
+        "spatial_lr": 88.64,
+        "flora_fauna": 63.49,
+        "geo_culture": 68.57,
+        "people": 60.0,
+        "general": 77.63
+      }
+    }
+  ],
+  "full_fusion_weights": {
+    "primary_672": 0.0,
+    "highres_896_tta": 0.5291,
+    "evidence_paddleocr_rag_tta": 0.4709
+  },
+  "full_fusion_temps": [
+    1.175,
+    0.75,
+    0.75
+  ],
+  "peak_vram_gb": 3.62,
+  "elapsed_min": 17.14
+}

@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+.venv/
+.vscode/
+__pycache__/
+.ipynb_checkpoints/
+*.py[cod]
+*.log
+*.safetensors
+*.gguf
+
+/FINAL SUBMISSION FORM/
+/Datathon_Final_Verification_Form.pdf
+/ruet-cse-fest-2-k-27-datathon/
+/workspace_bangla_mm_mcq/
+/gguf_models/
+/ruet-evidence-assets.zip
+/ruet-final-probs-artifacts.zip
+/ruet_q38_27b_resumed_checkpoint/results (2)/
+/ruet_q38_27b_resumed_checkpoint/results (2).zip
+/ruet_q38_27b_resumed_checkpoint/wheelhouse/
+/local_lab/cache/
+/local_lab/img_cache_560/
+/local_lab/models/
+/local_lab/multimodal_kb_v2/
+/local_lab/rag_v2_raw/
+/local_lab/runs/**/*.jsonl
+/local_lab/splits/*.jsonl

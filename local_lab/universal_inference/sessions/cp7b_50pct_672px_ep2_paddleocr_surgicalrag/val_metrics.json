@@ -1,0 +1,41 @@
+{
+  "session": "cp7b_50pct_672px_ep2_paddleocr_surgicalrag",
+  "n_val": 596,
+  "cache": "OCR=ocr_v3_val596.json | RAG=rag_v3_val596.json",
+  "pass1": {
+    "acc": 65.77,
+    "nll": 0.9234,
+    "cats": {
+      "ocr": 63.31,
+      "spatial_lr": 71.59,
+      "flora_fauna": 61.42,
+      "geo_culture": 61.97,
+      "people": 42.11,
+      "general": 73.03
+    }
+  },
+  "pass2_ev_tta": {
+    "acc": 66.78,
+    "nll": 0.8927,
+    "cats": {
+      "ocr": 64.03,
+      "spatial_lr": 75.0,
+      "flora_fauna": 62.99,
+      "geo_culture": 61.97,
+      "people": 42.11,
+      "general": 73.03
+    }
+  },
+  "final_blended": {
+    "acc": 67.11,
+    "nll": 0.8898,
+    "cats": {
+      "ocr": 64.75,
+      "spatial_lr": 73.86,
+      "flora_fauna": 62.99,
+      "geo_culture": 63.38,
+      "people": 42.11,
+      "general": 73.68
+    }
+  }
+}

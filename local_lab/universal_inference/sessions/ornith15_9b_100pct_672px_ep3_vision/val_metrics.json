@@ -1,0 +1,41 @@
+{
+  "session": "ornith15_9b_100pct_672px_ep3_vision",
+  "n_val": 596,
+  "cache": "OCR=ocr_v3_val596.json | RAG=rag_v3_val596.json",
+  "pass1": {
+    "acc": 74.83,
+    "nll": 0.8293,
+    "cats": {
+      "ocr": 72.66,
+      "spatial_lr": 93.18,
+      "flora_fauna": 70.87,
+      "geo_culture": 66.2,
+      "people": 47.37,
+      "general": 76.97
+    }
+  },
+  "pass2_ev_tta": {
+    "acc": 77.35,
+    "nll": 0.7323,
+    "cats": {
+      "ocr": 81.29,
+      "spatial_lr": 92.05,
+      "flora_fauna": 74.8,
+      "geo_culture": 63.38,
+      "people": 42.11,
+      "general": 78.29
+    }
+  },
+  "final_blended": {
+    "acc": 77.35,
+    "nll": 0.7229,
+    "cats": {
+      "ocr": 79.14,
+      "spatial_lr": 93.18,
+      "flora_fauna": 74.8,
+      "geo_culture": 66.2,
+      "people": 47.37,
+      "general": 77.63
+    }
+  }
+}

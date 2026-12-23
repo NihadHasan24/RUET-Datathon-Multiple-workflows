@@ -1,0 +1,12 @@
+{
+  "session": "qwen35_9b_10ep_evidence_live",
+  "stage": "test_pass2_ev",
+  "shift": 4,
+  "done": 3947,
+  "total": 3947,
+  "pct": 100.0,
+  "samp_per_sec": 1.33,
+  "eta_min": 0.0,
+  "vram_gb": 4.2,
+  "updated_at": "2026-12-12T11:32:14"
+}

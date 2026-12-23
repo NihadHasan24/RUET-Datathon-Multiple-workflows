@@ -1,0 +1,19 @@
+{
+  "source_train_rows": 2976,
+  "seed": 42,
+  "cache_max_side": 560,
+  "splits": {
+    "30": {
+      "train": 595,
+      "val": 298,
+      "total": 893
+    },
+    "20": {
+      "train": 446,
+      "val": 149,
+      "total": 595
+    }
+  },
+  "cached_images": 893,
+  "cache_mb": 87.39
+}

@@ -1,0 +1,12 @@
+{
+  "name": "cp7b_50pct_672px_ep2_paddleocr_surgicalrag",
+  "adapter_dir": "D:\\Ruet\\local_lab\\runs\\cp7b_50pct_672px_ep2_paddleocr_surgicalrag\\best_adapter",
+  "base_model": "D:\\Ruet\\local_lab\\models\\CulturalPangea-7B-hf",
+  "family": "llava_next",
+  "prompt_style": "cp7b_evidence",
+  "primary_side": 672,
+  "expert_side": 672,
+  "is_evidence_trained": true,
+  "lora_r": 32,
+  "size_mb": 324.5
+}

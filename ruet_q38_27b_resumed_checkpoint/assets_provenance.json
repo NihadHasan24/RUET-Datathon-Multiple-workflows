@@ -1,0 +1,31 @@
+{
+  "a": {
+    "repo": "Qwen/Qwen3.8-27B",
+    "files": {
+      "chat_template.jinja": "af16f654968d47d09a6c604e00370b12dbc21f76456f59c9e98b82e84d9f6375",
+      "config.json": "191e0af232104ed8b65258cf3fb2b842e288008baca7633c11b82a1ac7203aab",
+      "model-00001-of-00018.safetensors": "71aaa142c14816d97c7a78cee09d45d08f4d08ca04edb07c6b3fe921e4bf08ff",
+      "model-00002-of-00018.safetensors": "40b9310a00cdc066e8d4fa286fa61b0f72e2a356eb64aa38920b0dbfbf3a7fb0",
+      "model-00003-of-00018.safetensors": "f7052240ffdc70a38af0f1f4a4aa9ff4cd6a6b8e6c1febd351466794e91c05f4",
+      "model-00004-of-00018.safetensors": "b30fd9d71b327d3e831a2d090c0bc9e5ae79ecc7c7fccd0e29e7844385c9db9d",
+      "model-00005-of-00018.safetensors": "7282e9f9b16f2d31b2d6022345fe1e3f7c788c0090977871738d5fcdce9c4a78",
+      "model-00006-of-00018.safetensors": "4689cf072ee79a0386e98e4c8b5bc3936b0cc5c4659476aeb13f5613872d95c8",
+      "model-00007-of-00018.safetensors": "f6cb2b1f6f3093e6f0f6e7f537b3ce8977096a957afeae0f757380d83a1f4171",
+      "model-00008-of-00018.safetensors": "3e85179c6b46b09dcf05491df6b105451e5af01f45e9116cd8df835d626d94e7",
+      "model-00009-of-00018.safetensors": "23e165c5ce9320c04939980d448cdccf11da2ca6a3ba115525443db0d7aed0a8",
+      "model-00010-of-00018.safetensors": "5227119a640cb5e4ec2999ca35d448a6675b505b32258baf3457dfd6efeb629e",
+      "model-00011-of-00018.safetensors": "8a499a350ab4af73879746f0a0b12c0ef49fde6fa4278ed0009d79cf904f3f2c",
+      "model-00012-of-00018.safetensors": "d26bb38839f5ec7594a582b5416a9a7a77f0467494e9f842312c2a3c2a9e48cd",
+      "model-00013-of-00018.safetensors": "5216079ed079dc229908dabdc07af7ef7dc6811aa16e9e0e3686a1aaaa487161",
+      "model-00014-of-00018.safetensors": "4ad3ce742e62dfcbe787570e87ef17ea1f83c9ecaede08bc5657a57418d6250c",
+      "model-00015-of-00018.safetensors": "ab28e73699703fa1c1742afc77f860e0a63d62565848339efa5ca0703a3eb429",
+      "model-00016-of-00018.safetensors": "8a445a4c5287979f1422d28c2c853f0c37c8c2abd9b4ea8648c2894e0401a58b",
+      "model-00017-of-00018.safetensors": "021d147a2c405358b2a8612ee465642cb7eb792048a043a4fc212f5b51c1dc4c",
+      "model-00018-of-00018.safetensors": "910c0ce9d012b6fbeb6f0adb80e753554dec4acd64459e42a0d319febaca4608",
+      "model.safetensors.index.json": "77042094076611b69791a610065f28b7013b8c621795fa86ddccc8bac7d1b9df",
+      "preprocessor_config.json": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516",
+      "tokenizer.json": "0997f410c57a1f4e53b09e4be8f4a172d90edd9564368fb0847030937229b9f3",
+      "tokenizer_config.json": "207c03c41a06a9c3b0cc527d8a56115159c1eac6b59a4ffae85b646e773d074e"
+    }
+  }
+}

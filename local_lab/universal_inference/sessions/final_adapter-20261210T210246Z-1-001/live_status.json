@@ -1,0 +1,12 @@
+{
+  "session": "final_adapter-20261210T210246Z-1-001",
+  "stage": "test_pass2_ev",
+  "shift": 4,
+  "done": 2227,
+  "total": 2227,
+  "pct": 100.0,
+  "samp_per_sec": 1.96,
+  "eta_min": 0.0,
+  "vram_gb": 5.27,
+  "updated_at": "2026-12-12T19:50:02"
+}

@@ -1,0 +1,110 @@
+{
+  "repo": "Qwen/Qwen3.8-27B",
+  "best_epoch": 2,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.9739,
+      "accuracy": 0.7231543624161074,
+      "correct": 431,
+      "n": 596,
+      "nll": 0.7291679649259887,
+      "categories": {
+        "flora_fauna": {
+          "accuracy": 0.753731343283582,
+          "n": 134
+        },
+        "general": {
+          "accuracy": 0.75,
+          "n": 152
+        },
+        "geo_culture": {
+          "accuracy": 0.6666666666666666,
+          "n": 63
+        },
+        "ocr": {
+          "accuracy": 0.6482758620689655,
+          "n": 145
+        },
+        "people": {
+          "accuracy": 0.5,
+          "n": 16
+        },
+        "spatial_lr": {
+          "accuracy": 0.8372093023255814,
+          "n": 86
+        }
+      }
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5533,
+      "accuracy": 0.7265100671140939,
+      "correct": 433,
+      "n": 596,
+      "nll": 0.7846613485219998,
+      "categories": {
+        "flora_fauna": {
+          "accuracy": 0.753731343283582,
+          "n": 134
+        },
+        "general": {
+          "accuracy": 0.7368421052631579,
+          "n": 152
+        },
+        "geo_culture": {
+          "accuracy": 0.746031746031746,
+          "n": 63
+        },
+        "ocr": {
+          "accuracy": 0.6344827586206897,
+          "n": 145
+        },
+        "people": {
+          "accuracy": 0.5,
+          "n": 16
+        },
+        "spatial_lr": {
+          "accuracy": 0.8488372093023255,
+          "n": 86
+        }
+      }
+    }
+  ],
+  "n_train": 2380,
+  "n_val": 596,
+  "optimizer_updates": 596,
+  "wall_seconds": 22852.2,
+  "inference_resolution_tta": {
+    "accuracy": 0.7718120805369127,
+    "correct": 460,
+    "n": 596,
+    "nll": 0.6738899663020832,
+    "categories": {
+      "flora_fauna": {
+        "accuracy": 0.7835820895522388,
+        "n": 134
+      },
+      "general": {
+        "accuracy": 0.7631578947368421,
+        "n": 152
+      },
+      "geo_culture": {
+        "accuracy": 0.7142857142857143,
+        "n": 63
+      },
+      "ocr": {
+        "accuracy": 0.7655172413793103,
+        "n": 145
+      },
+      "people": {
+        "accuracy": 0.5625,
+        "n": 16
+      },
+      "spatial_lr": {
+        "accuracy": 0.8604651162790697,
+        "n": 86
+      }
+    }
+  }
+}
